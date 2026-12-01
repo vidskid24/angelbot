@@ -2352,12 +2352,6 @@
     "L4-S1-TRaphael": {
       "title": "Raphael"
     },
-    "L4-S2-TColorCodingCall1": {
-      "title": "Color Coding Call 1"
-    },
-    "L4-S2-TColorCodingCall2": {
-      "title": "Color Coding Call 2"
-    },
     "L4-S2": {
       "title": "Third God Particle"
     },
@@ -2456,6 +2450,12 @@
     },
     "L4-S16": {
       "title": "Consistency"
+    },
+    "L4-S16-TColorCode": {
+      "title": "Color Codes"
+    },
+    "L4-S16-TColorCodeQA": {
+      "title": "Color Codes Q&A"
     },
     "L4-S16-TQA": {
       "title": "Q&A"

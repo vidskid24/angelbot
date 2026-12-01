@@ -1,0 +1,813 @@
+Course catalog source filenames
+From ingested style-guide files mapped to catalog units.
+Total files: 702  |  Catalog units: 699
+
+========================================================================
+L1  Energy Essentials - Level 1
+========================================================================
+L1-C1-T1-TheMechanicsOfYou.txt                                  L1-C1-T1  The Mechanics of You
+L1-C1-T2-Clear Your Energy.txt                                  L1-C1-T2  Clear Your Energy
+L1-C1-T3-Energy Flows Where You Are Present.txt                 L1-C1-T3  Energy Flows Where You Are Present
+L1-C1-T4-In the World Not of It.txt                             L1-C1-T4  In the World Not of It
+L1-C1-V-GroundingCord.txt                                       L1-C1-V  Grounding Cord
+L1-C2-HowDidIGetHere.txt                                        L1-C2  How did I get here?
+L1-C2-V-The Center of Your Head.txt                             L1-C2-V  The Center of Your Head
+L1-C3-The Rose, Aura & Octahedron.txt                           L1-C3  The Rose, Aura & Octahedron
+L1-C3-V-TheRoseTool.txt                                         L1-C3-V  The Rose Tool
+L1-C4-BuildingYourPersonalPowerField.txt                        L1-C4  Building your Personal Power Field
+L1-C4-V-Animation of Your Field.txt                             L1-C4-V  Animation of Your Field
+L1-C5-SacredHeartandPinkDiamond.txt                             L1-C5  Sacred Heart and Pink Diamond
+L1-C6-YourPlatormofWords.txt                                    L1-C6  Your Platform of Words
+L1-C6-V-LayersofThought.txt                                     L1-C6-V  The Layers of Thought
+L1-C7-PuttingItAllTogether.txt                                  L1-C7  Putting It All Together
+L1-Extra-YourPersonalEvolutionQandA.txt                         L1-Extra-YourPersonalEvolutionQandA  Your Personal Evolution Q&A
+
+========================================================================
+L2  Core - Level 2
+========================================================================
+L2-S1-TFull.txt                                                 L2-S1  Meet the Teachers
+L2-S2-TFull.txt                                                 L2-S2  Be The Word
+L2-S3-TFull.txt                                                 L2-S3  Orange Dragonfly
+L2-S3-Q&A Clairvoyance.txt                                      L2-S3-QA  Q&A Clairvoyance
+L2-S4-TFull.txt                                                 L2-S4  Merlin's Crystal Ball
+L2-S4-Chair Exercise.txt                                        L2-S4-ChairExercise  Chair Exercise
+L2-S4-Q&A.txt                                                   L2-S4-QA  Q&A
+L2-S5-TFull.txt                                                 L2-S5  Clearing Aspects of Past Lifetimes
+L2-S5-Another Q&A Call.txt                                      L2-S5-AnotherQACall  Another Q&A Call
+L2-S5-Extra Practice Complete Class.txt                         L2-S5-ExtraPracticeCompleteClass  Extra Practice Complete Class
+L2-S6-TFull.txt                                                 L2-S6  Clearing the Veils
+L2-S7-TFull.txt                                                 L2-S7  Transforming the Octahedron
+L2-S8-TFull.txt                                                 L2-S8  Seven Layers of Thought
+L2-S8-Q&A.txt                                                   L2-S8-QA  Q&A
+L2-S8-Seven Layers of Thought - Extra Class.txt                 L2-S8-SevenLayersofThoughtExtraClass  Seven Layers of Thought - Extra Class
+L2-S9-TFull.txt                                                 L2-S9  Rays of Creation
+L2-S9-Q&A.txt                                                   L2-S9-QA  Q&A
+L2-S10-TFull.txt                                                L2-S10  4th, 5th, 6th Rays
+L2-S11-TFull.txt                                                L2-S11  Wellbeing Platform
+L2-S11-Extra Play.txt                                           L2-S11-ExtraPlay  Extra Play
+L2-S11-Wellbeing Platform.txt                                   L2-S11-WellbeingPlatform  Wellbeing Platform
+L2-S12-TFull.txt                                                L2-S12  Triads
+L2-S13-TFull.txt                                                L2-S13  Compressing Light
+L2-S13-Kuthumi on the Second Triad.txt                          L2-S13-KuthumiontheSecondTriad  Kuthumi on the Second Triad
+L2-S13-Q&A-1.txt                                                L2-S13-QA1  Q&A 1
+L2-S13-Q&A-2.txt                                                L2-S13-QA2  Q&A 2
+L2-S14-TFull.txt                                                L2-S14  Blending First and Second Triads
+L2-S15-TFull.txt                                                L2-S15  The Cube
+L2-S15-Q&A.txt                                                  L2-S15-QA  Q&A
+L2-S16-TFull.txt                                                L2-S16  Success Strings
+L2-S17-TFull.txt                                                L2-S17  Eighth and Ninth Rays of Creation
+L2-S17-Metatron.txt                                             L2-S17-Metatron  Metatron
+L2-S17-Zadkiel Third Ray.txt                                    L2-S17-ZadkielThirdRay  Zadkiel Third Ray
+L2-S18-TFull.txt                                                L2-S18  The Five Elements
+L2-S18-Thought Strings Home-Play.txt                            L2-S18-ThoughtStringsHomePlay  Thought Strings Home-Play
+L2-S19-TFull.txt                                                L2-S19  Using the Five Elements
+L2-S19-Absorbing Templates-1.txt                                L2-S19-AbsorbingTemplates1  Absorbing Templates 1
+L2-S19-Absorbing Templates-2.txt                                L2-S19-AbsorbingTemplates2  Absorbing Templates 2
+L2-S19-Monitor Rays.txt                                         L2-S19-MonitorRays  Monitor Rays
+L2-S19-Previous Group.txt                                       L2-S19-PreviousGroup  Previous Group
+L2-S20-TFull.txt                                                L2-S20  Eighth Ray #2
+L2-S20-Previous Group.txt                                       L2-S20-PreviousGroup  Previous Group
+L2-S20-Zadkiel.txt                                              L2-S20-Zadkiel  Zadkiel
+L2-S21-T8Ray3-Fullv2.txt                                        L2-S21-T8Ray3Fullv2  Eighth Ray #3
+L2-S21-TPrev8Ray3 Full.txt                                      L2-S21-TPrev8Ray3Full  Previous Class
+L2-S21-TZadkiel Waves and 8Ray.txt                              L2-S21-TZadkielWavesand8Ray  Zadkiel - Waves and Eighth Ray
+L2-S22-T8Ray4 Full-v2.txt                                       L2-S22-T8Ray4Fullv2  Eighth Ray #4 Full v2
+L2-S22-THiderNeutral-v2.txt                                     L2-S22-THiderNeutralv2  Hider Neutral v2
+L2-S22-TLack-v2.txt                                             L2-S22-TLackv2  Lack v2
+L2-S22-TMetatron.txt                                            L2-S22-TMetatron  Metatron
+L2-S22-TPrev8Ray4 Full.txt                                      L2-S22-TPrev8Ray4Full  Previous Eighth Ray #4 Full
+L2-S23-TFull.txt                                                L2-S23  Spinning the Triads
+L2-S24-TFull.txt                                                L2-S24  Optimum Balanced Health
+L2-S25-TFull.txt                                                L2-S25  Holy Spirit, Permission, Curiosity
+L2-S25-TQ&A1.txt                                                L2-S25-TQA1  Q&A 1
+L2-S25-TQ&A2.txt                                                L2-S25-TQA2  Q&A 2
+L2-S25-TWhatIsLight.txt                                         L2-S25-TWhatIsLight  What Is Light
+L2-S26-TFull.txt                                                L2-S26  Reconfigure the Lower Three Chakras
+L2-S26-TQ&A.txt                                                 L2-S26-TQA  Q&A
+L2-S27-TFull.txt                                                L2-S27  El Shaddai
+L2-S28-TFull.txt                                                L2-S28  Clear Survival, Separation, Not Accepted
+L2-S28-T4Q&A.txt                                                L2-S28-T4QA  Q&A 4
+L2-S29-TFull.txt                                                L2-S29  Clearing Limitations and Being Denied
+L2-S29-TMetatronFull.txt                                        L2-S29-TMetatronFull  Metatron Full
+L2-S29-TQ&A.txt                                                 L2-S29-TQA  Q&A
+L2-S30-TFull.txt                                                L2-S30  Clear Bloodstream and Agreements
+L2-S30-TKuthumi.txt                                             L2-S30-TKuthumi  Kuthumi
+L2-S30-TKuthumiQ&A.txt                                          L2-S30-TKuthumiQA  Kuthumi Q&A
+L2-S30-TQ&A.txt                                                 L2-S30-TQA  Q&A
+L2-S31-TFull.txt                                                L2-S31  Merge Mental and Emotional Bodies
+L2-S31-TMichael.txt                                             L2-S31-TMichael  Michael
+L2-S31-TQ&AFull.txt                                             L2-S31-TQAFull  Q&A Full
+L2-S32-TFull.txt                                                L2-S32  Disrupt First Chakra and Rational Mind
+L2-S32-TKuthumi.txt                                             L2-S32-TKuthumi  Kuthumi
+L2-S32-TQ&AWhatToolsToUse.txt                                   L2-S32-TQAWhatToolsToUse  Q&A What Tools To Use
+L2-S33-TFull.txt                                                L2-S33  First Chakra, Wellbeing, Red
+L2-S33-Summary of the Twelve Rays of Creation.txt               L2-S33-SummaryoftheTwelveRaysofCreation  Summary of the Twelve Rays of Creation
+L2-S33-TMetatron-enhanced-80p.txt                               L2-S33-TMetatronenhanced80p  Metatron Enhanced 80p
+L2-S33-TQ&A.txt                                                 L2-S33-TQA  Q&A
+L2-S34-TFull.txt                                                L2-S34  Eye of Horus
+L2-S34-TQ&A.txt                                                 L2-S34-TQA  Q&A
+L2-S34-TUriel.txt                                               L2-S34-TUriel  Uriel
+L2-S35-TFull.txt                                                L2-S35  Holy Spirit into the Eye of Horus
+L2-S35-TMeditation.txt                                          L2-S35-TMeditation  Meditation
+L2-S35-TMetatron.txt                                            L2-S35-TMetatron  Metatron
+L2-S36-TFull.txt                                                L2-S36  Red and the First Three Rays
+L2-S36-TUriel.txt                                               L2-S36-TUriel  Uriel
+L2-S30-TFull (1).txt                                            L2-S30-TFull1
+L2-S30-TKuthumi (1).txt                                         L2-S30-TKuthumi1
+
+========================================================================
+L3  Rewire - Level 3
+========================================================================
+L3-S1a-TFull.txt                                                L3-S1  Ehyeh Asher Ehyeh
+L3-S1a-TExtraEnergyWork.txt                                     L3-S1-TExtraEnergyWork  Extra Energy Work
+L3-S1a-TExtraUriel.txt                                          L3-S1-TExtraUriel  Extra Uriel
+L3-S1a-TKuthumi.txt                                             L3-S1-TKuthumi  Kuthumi
+L3-S1a-TQ&A.txt                                                 L3-S1-TQA  Q&A
+L3-S2a-TFull.txt                                                L3-S2  Beauty. Cube in Lower Chakras
+L3-S2a-TMetatron.txt                                            L3-S2-TMetatron  Metatron
+L3-S3a-TFull.txt                                                L3-S3  Using the Cube for Creation
+L3-S3a-TZadkiel.txt                                             L3-S3-TZadkiel  Zadkiel
+L3-S4a-TFull.txt                                                L3-S4  Unimpaired Comprehension as Creator Intended
+L3-S4a-TQ&A.txt                                                 L3-S4-TQA  Q&A
+L3-S5a-TFull.txt                                                L3-S5  Tenth Ray of Creation
+L3-S5a-TUriel.txt                                               L3-S5-TUriel  Uriel
+L3-S6a-TFull.txt                                                L3-S6  Multiple Attention Points. Chair Exercise. Soul Star.
+L3-S7a-TFull.txt                                                L3-S7  Tenth Ray - Unlimited Possibilities
+L3-S7a-TKuthumi.txt                                             L3-S7-TKuthumi  Kuthumi
+L3-S8a-TFull.txt                                                L3-S8  Tenth Ray to Organize in the Non-Physical
+L3-S9a-TFull.txt                                                L3-S9  The Icosahedron and Magnetic Fields
+L3-S10a-TFull.txt                                               L3-S10  Taking Density Out of the Physical
+L3-S10a-TUriel.txt                                              L3-S10-TUriel  Uriel
+L3-S11a-TFull.txt                                               L3-S11  Add Tones to Lower Four Chakras. Breathing
+L3-S12a-TFull.txt                                               L3-S12  Unified Field Within Lower Four Chakras
+L3-S12a-TKuthumi.txt                                            L3-S12-TKuthumi  Kuthumi
+L3-S13a-TFull.txt                                               L3-S13  Sound Currents of Lower Four Chakras
+L3-S14a-TFull.txt                                               L3-S14  Restoring the Christed Matrix
+L3-S15a-TFull.txt                                               L3-S15  Environment in the Cube
+L3-S16a-TFull.txt                                               L3-S16  First Ray of Will and Power
+L3-S16a-TElMorya.txt                                            L3-S16-TElMorya  El Morya
+L3-S17a-TFull.txt                                               L3-S17  Intwine Will and Power with the Unified Field
+L3-S17a-TElMorya1.txt                                           L3-S17-TElMorya1  El Morya 1
+L3-S17a-TElMorya2.txt                                           L3-S17-TElMorya2  El Morya 2
+L3-S18a-TFull.txt                                               L3-S18  The Five Elements
+L3-S19a-TFull.txt                                               L3-S19  Using the Five Elements
+L3-S19a-TKuthumi.txt                                            L3-S19-TKuthumi  Kuthumi
+L3-S20a-TFull.txt                                               L3-S20  The Pineal Gland is Key to Consciousness
+L3-S20a-TMetatron.txt                                           L3-S20-TMetatron  Metatron
+L3-S20a-TQ&A.txt                                                L3-S20-TQA  Q&A
+L3-S21a-TFull.txt                                               L3-S21  Ignite the Pilot Light in the Pineal Gland
+L3-S21a-TMetatron.txt                                           L3-S21-TMetatron  Metatron
+L3-S21a-TQ&A.txt                                                L3-S21-TQA  Q&A
+L3-S22a-TFull.txt                                               L3-S22  Three Still Points: Heart, Pineal, Soul Star
+L3-S23a-TFull.txt                                               L3-S23  Yellow Unifies the Emotional-Mental-Physical
+L3-S23a-TYeshua.txt                                             L3-S23-TYeshua  Yeshua
+L3-S24a-TFull.txt                                               L3-S24  Triangle of Yellow
+L3-S24a-TYeshua.txt                                             L3-S24-TYeshua  Yeshua
+L3-S25a-TFull.txt                                               L3-S25  Work With the Yellow Color Coding. Stability.
+L3-S25a-TJimRoxane.txt                                          L3-S25-TJimRoxane  Jim Roxane
+L3-S25a-TQ&A.txt                                                L3-S25-TQA  Q&A
+L3-S25a-TYeshua.txt                                             L3-S25-TYeshua  Yeshua
+L3-S26a-TFull.txt                                               L3-S26  With Tenth Ray - Open the Eye of Horus Further
+L3-S26a-TMetatron.txt                                           L3-S26-TMetatron  Metatron
+L3-S27a-TFull.txt                                               L3-S27  Multi-Dimensional Fractals of You as Soul
+L3-S27a-TKuthumi.txt                                            L3-S27-TKuthumi  Kuthumi
+L3-S28a-TFull.txt                                               L3-S28  Blue Coding
+L3-S28a-TMetatron.txt                                           L3-S28-TMetatron  Metatron
+L3-S29a-TFull.txt                                               L3-S29  Blue Coding - Stable and Fluid
+L3-S29a-TBlueCoding.txt                                         L3-S29-TBlueCoding  Blue Coding
+L3-S29a-TYeshua.txt                                             L3-S29-TYeshua  Yeshua
+L3-S30a-TFull.txt                                               L3-S30  Play with Yellow and Blue, the Rays and Chakras
+L3-S30a-TMetatron.txt                                           L3-S30-TMetatron  Metatron
+L3-S31a-TFull.txt                                               L3-S31  Green Coding
+L3-S31a-TJimJoan.txt                                            L3-S31-TJimJoan  Jim Joan
+L3-S31a-TJimJoanMetatronFull.txt                                L3-S31-TJimJoanMetatronFull  Jim Joan Metatron Full
+L3-S31a-TJimMetatron.txt                                        L3-S31-TJimMetatron  Jim Metatron
+L3-S32a-TFull.txt                                               L3-S32  Red and Yellow Codes, the Chakras, Triads and Rays
+L3-S33a-TFull.txt                                               L3-S33  Bring the Lower Chakras into a Cohesive State
+L3-S33a-TQ&A.txt                                                L3-S33-TQA  Q&A
+L3-S33a-TYeshua.txt                                             L3-S33-TYeshua  Yeshua
+L3-S34a-TFull.txt                                               L3-S34  More Play with Coding. You are the Creator.
+L3-S34a-TKuthumi.txt                                            L3-S34-TKuthumi  Kuthumi
+L3-S35a-TFull.txt                                               L3-S35  Blue Code to Smooth Emotional Scars and Self-Doubt
+L3-S35a-TQ&A.txt                                                L3-S35-TQA  Q&A
+L3-S35a-TRaphael.txt                                            L3-S35-TRaphael  Raphael
+L3-S36a-TFull.txt                                               L3-S36  Green Code in Heart Chamber. New Human.
+L3-S36a-TRaphael.txt                                            L3-S36-TRaphael  Raphael
+L3-S37a-TFull.txt                                               L3-S37  Cell Within the Wall, Molecule, Atom, God Particle
+L3-S37a-TQ&A.txt                                                L3-S37-TQA  Q&A
+L3-S37a-TRaphael.txt                                            L3-S37-TRaphael  Raphael
+
+========================================================================
+L4  Connect - Level 4
+========================================================================
+L4-S1a-TFull.txt                                                L4-S1  First Two God Particles
+L4-S1a-TGroupCallFull.txt                                       L4-S1-TGroupCallFull  Group Call Full
+L4-S1a-TRaphael.txt                                             L4-S1-TRaphael  Raphael
+L4-S2a-TFull.txt                                                L4-S2  Third God Particle
+L4-S2a-TRaphael.txt                                             L4-S2-TRaphael  Raphael
+L4-S3a-TFull.txt                                                L4-S3  Alternate Scenes, Fourth Particle
+L4-S3a-TUriel.txt                                               L4-S3-TUriel  Uriel
+L4-S4a-TFull.txt                                                L4-S4  Bridging to Experience the Physical in the Fifth Dimension
+L4-S4a-TUriel.txt                                               L4-S4-TUriel  Uriel
+L4-S5a-TFull.txt                                                L4-S5  Blend with Uriel, Raphael, Metatron. Know What They Know.
+L4-S5a-TMetatron.txt                                            L4-S5-TMetatron  Metatron
+L4-S5a-TQ&AFull.txt                                             L4-S5-TQAFull  Q&A Full
+L4-S6a-TFull.txt                                                L4-S6  As a Group, We Alter Mass Consciousness
+L4-S6a-TQ&A.txt                                                 L4-S6-TQA  Q&A
+L4-S6a-TZadkiel.txt                                             L4-S6-TZadkiel  Zadkiel
+L4-S7a-TFull.txt                                                L4-S7  Loop a Word Through Triads, Chakras
+L4-S7a-TCorrectionfromJim.txt                                   L4-S7-TCorrectionfromJim  Correctionfrom Jim
+L4-S7a-TZadkiel.txt                                             L4-S7-TZadkiel  Zadkiel
+L4-S8a-TFull.txt                                                L4-S8  Christed Matrix, Yellow Code, Tetrahedron Loop
+L4-S8a-TYeshua.txt                                              L4-S8-TYeshua  Yeshua
+L4-S9a-TFull.txt                                                L4-S9  Intend to be a Fully Christed Being
+L4-S9a-TYeshua.txt                                              L4-S9-TYeshua  Yeshua
+L4-S10a-TFull.txt                                               L4-S10  Looping to Allow the Christed Matrix Within You
+L4-S10a-TYeshuaFull.txt                                         L4-S10-TYeshuaFull  Yeshua Full
+L4-S11a-TFull.txt                                               L4-S11  Balance and Unity of Divine Feminine and Masculine
+L4-S11-New perspective on death.txt                             L4-S11-Newperspectiveondeath  New perspective on death
+L4-S11a-TYeshuaAnna.txt                                         L4-S11-TYeshuaAnna  Yeshua Anna
+L4-S12a-TFull.txt                                               L4-S12  Clear Distorted Patterns of Feminine and Masculine
+L4-S12a-TMotherMary.txt                                         L4-S12-TMotherMary  Mother Mary
+L4-S13a-TFull.txt                                               L4-S13  Feminine and Masculine Triads
+L4-S13a-TFeminineTriad.txt                                      L4-S13-TFeminineTriad  Feminine Triad
+L4-S15a-TFull.txt                                               L4-S15  Rest
+L4-S15a-TYeshua.txt                                             L4-S15-TYeshua  Yeshua
+L4-S16a-TFull.txt                                               L4-S16  Consistency
+L4-S16-TColorCode.txt                                           L4-S16-TColorCode  Color Codes
+L4-S16-TColorCodeQA.txt                                         L4-S16-TColorCodeQA  Color Codes Q&A
+L4-S16a-TQ&A.txt                                                L4-S16-TQA  Q&A
+L4-S17a-TFull.txt                                               L4-S17  Match Yeshua, Kuthumi Within the Sacred Heart
+L4-S17a-TQ&A.txt                                                L4-S17-TQA  Q&A
+L4-S17a-TYeshua.txt                                             L4-S17-TYeshua  Yeshua
+L4-S18a-TFull.txt                                               L4-S18  Multiple Ways to Access the Living Light
+L4-S18a-TKuthumi.txt                                            L4-S18-TKuthumi  Kuthumi
+L4-S18a-TQ&A.txt                                                L4-S18-TQA  Q&A
+L4-S19a-TConversationJimRoxane.txt                              L4-S19-TConversationJimRoxane  Conversation Jim Roxane
+L4-S19a-TQ&A.txt                                                L4-S19-TQA  Q&A
+L4-S19a-TYeshua.txt                                             L4-S19-TYeshua  Yeshua
+L4-S20a-TFull.txt                                               L4-S20  Compression of Golden Liquid Light
+L4-S20a-TQ&A.txt                                                L4-S20-TQA  Q&A
+L4-S20a-TYeshua.txt                                             L4-S20-TYeshua  Yeshua
+L4-S21a-TFull.txt                                               L4-S21  Light Radiation Through All Your Bodies
+L4-S21a-TMetatron.txt                                           L4-S21-TMetatron  Metatron
+L4-S21a-TQ&A.txt                                                L4-S21-TQA  Q&A
+L4-S22a-TFull.txt                                               L4-S22  Ecstasy
+L4-S22a-TMetatron.txt                                           L4-S22-TMetatron  Metatron
+L4-S22a-TQ&A.txt                                                L4-S22-TQA  Q&A
+L4-S23a-TFull.txt                                               L4-S23  Ecstasy Through the Bodies
+L4-S23a-TMetatron.txt                                           L4-S23-TMetatron  Metatron
+L4-S24a-TFull.txt                                               L4-S24  Integrate within the Unified Field, Christed Consciousness, Over Soul, Christed Body
+L4-S24a-TYeshua.txt                                             L4-S24-TYeshua  Yeshua
+L4-S25a-TFull.txt                                               L4-S25  Glands, Chakras and the Crystalline body
+L4-S25a-TKuthumi.txt                                            L4-S25-TKuthumi  Kuthumi
+L4-S25a-TQ&A.txt                                                L4-S25-TQA  Q&A
+L4-S26a-TFull.txt                                               L4-S26  The Breath Through the Sacred Heart
+L4-S26a-TYeshua.txt                                             L4-S26-TYeshua  Yeshua
+L4-S27a-TFull.txt                                               L4-S27  Directing Light into Organs, Glands, Cells. Tone.
+L4-S27a-TQ&A.txt                                                L4-S27-TQA  Q&A
+L4-S27a-TYeshua.txt                                             L4-S27-TYeshua  Yeshua
+L4-S28a-TFull.txt                                               L4-S28  The Eighth and Ninth Chakras
+L4-S28a-TKuthumi.txt                                            L4-S28-TKuthumi  Kuthumi
+L4-S29a-TFull.txt                                               L4-S29  All 14 Chakras
+L4-S29a-TMetatron.txt                                           L4-S29-TMetatron  Metatron
+L4-S29a-TQ&A.txt                                                L4-S29-TQA  Q&A
+L4-S30a-TFull.txt                                               L4-S30  Absorption
+L4-S30a-TQ&A.txt                                                L4-S30-TQA  Q&A
+L4-S30a-TYeshua.txt                                             L4-S30-TYeshua  Yeshua
+L4-S31a-TFull.txt                                               L4-S31  More Work with the 14 Chakras
+L4-S31a-TKuthumi.txt                                            L4-S31-TKuthumi  Kuthumi
+L4-S32a-TFull.txt                                               L4-S32  Creative Applications of the Eighth Ray
+L4-S32a-TMetatron.txt                                           L4-S32-TMetatron  Metatron
+L4-S32a-TUriel.txt                                              L4-S32-TUriel  Uriel
+L4-S33a-TFull.txt                                               L4-S33  Light Within a Single Cell of Blood
+L4-S33a-TEnergyPractice.txt                                     L4-S33-TEnergyPractice  Energy Practice
+L4-S34a-TFull.txt                                               L4-S34  Deflate Nodule in the Reptilian Brain
+L4-S34a-TTarsisMetatron.txt                                     L4-S34-TTarsisMetatron  Tarsis Metatron
+L4-S35a-TFull.txt                                               L4-S35  Electrical Impulse into the Brain
+L4-S35a-TMetatron.txt                                           L4-S35-TMetatron  Metatron
+L4-S36a-TFull.txt                                               L4-S36  Activate the Lobes of Your Brain
+L4-S36a-TMetatron.txt                                           L4-S36-TMetatron  Metatron
+L4-S37a-TFull.txt                                               L4-S37  Morphic Fields
+L4-S37a-TMetatron.txt                                           L4-S37-TMetatron  Metatron
+L4-S38a-TFull.txt                                               L4-S38  Draw the Etheric Body to the Physical
+L4-S38a-TMetatron.txt                                           L4-S38-TMetatron  Metatron
+L4-S39a-TFull.txt                                               L4-S39  The Neuron Within the Cell
+L4-S39a-TMetatron.txt                                           L4-S39-TMetatron  Metatron
+L4-S39a-TQ&A.txt                                                L4-S39-TQA  Q&A
+L4-S40a-TFull.txt                                               L4-S40  ADP into ATP
+L4-S40a-TIntroADPTintoATP.txt                                   L4-S40-TIntroADPTintoATP  Intro ADP Tinto ATP
+L4-S40a-TMetatron.txt                                           L4-S40-TMetatron  Metatron
+L4-S41a-TFull.txt                                               L4-S41  Neutrality
+L4-S41a-TMetatron.txt                                           L4-S41-TMetatron  Metatron
+L4-S42a-Seg1TFull.txt                                           L4-S42-Seg1TFull  Segment 1 Full
+L4-S42a-Seg2TFull.txt                                           L4-S42-Seg2TFull  Segment 2 Full
+L4-S43a-TFull.txt                                               L4-S43  Elementals
+L4-S43a-TMelchizedek.txt                                        L4-S43-TMelchizedek  Melchizedek
+L4-S44a-TFull.txt                                               L4-S44  Light Body
+L4-S44a-Seg1TFull.txt                                           L4-S44-Seg1TFull  Segment 1 Full
+L4-S44a-Seg1TMelchizedek.txt                                    L4-S44-Seg1TMelchizedek  Segment 1: Melchizedek
+L4-S44a-Seg2TFull.txt                                           L4-S44-Seg2TFull  Segment 2 Full
+L4-S44a-Seg2TMetatron.txt                                       L4-S44-Seg2TMetatron  Segment 2: Metatron
+L4-S44a-Seg3TFull.txt                                           L4-S44-Seg3TFull  Segment 3 Full
+L4-S45a-TFull.txt                                               L4-S45  Integrate Light Body's Axiatonal Lines and Axial Spin Points
+L4-S45a-TMelchizedek.txt                                        L4-S45-TMelchizedek  Melchizedek
+L4-S45a-TQ&A.txt                                                L4-S45-TQA  Q&A
+L4-S46a-TFull.txt                                               L4-S46  Meridians
+L4-S46a-TMelchizedek.txt                                        L4-S46-TMelchizedek  Melchizedek
+L4-S46a-TWhereisLevel3Going.txt                                 L4-S46-TWhereisLevel3Going  Whereis Level 3 Going
+
+========================================================================
+L5  Living Lightbody - Level 5
+========================================================================
+L5-S1a-TFull.txt                                                L5-S1  Practice with Axiatonal Lines
+L5-S1a-TMelchizedek.txt                                         L5-S1-TMelchizedek  Melchizedek
+L5-S1a-TQ_A.txt                                                 L5-S1-TQA  Q&A
+L5-S2a-TFull.txt                                                L5-S2  More Practice with Meridians
+L5-S2a-EarlyMorningMessagefromMetatron.txt                      L5-S2-EarlyMorningMessagefromMetatron  Early Morning Messagefrom Metatron
+L5-S2a-TMelchizedek.txt                                         L5-S2-TMelchizedek  Melchizedek
+L5-S3a-TFull.txt                                                L5-S3  Lower Four Chakras and Axiatonal Light
+L5-S3a-TMelchizedek.txt                                         L5-S3-TMelchizedek  Melchizedek
+L5-S3a-TQ_A1.txt                                                L5-S3-TQA1  Q&A 1
+L5-S3a-TQ_A2.txt                                                L5-S3-TQA2  Q&A 2
+L5-S4a-TFull.txt                                                L5-S4  See, Hear, Feel Through the Eye of Horus
+L5-S5a-TFull.txt                                                L5-S5  The Ego Rests
+L5-S5a-TMelchizedek.txt                                         L5-S5-TMelchizedek  Melchizedek
+L5-S6a-TFull.txt                                                L5-S6  Color Codes to Ease Transformation
+L5-S6a-TKuthumi.txt                                             L5-S6-TKuthumi  Kuthumi
+L5-S7a-TFull.txt                                                L5-S7  A New Direction
+L5-S7a-TMetatron.txt                                            L5-S7-TMetatron  Metatron
+L5-S7a-TQ_A.txt                                                 L5-S7-TQA  Q&A
+L5-S8a-TFull.txt                                                L5-S8  First Layer of the Light Body
+L5-S8a-TJimRoxane.txt                                           L5-S8-TJimRoxane  Jim Roxane
+L5-S8a-TMetatron.txt                                            L5-S8-TMetatron  Metatron
+L5-S9a-TFull.txt                                                L5-S9  Second Layer of the Light Body
+L5-S9a-TMelchizedek.txt                                         L5-S9-TMelchizedek  Melchizedek
+L5-S10a-TFull.txt                                               L5-S10  Undifferentiated Light
+L5-S10a-TMetatron.txt                                           L5-S10-TMetatron  Metatron
+L5-S11a-TFull.txt                                               L5-S11  Fifth and Sixth Layers of Thought
+L5-S11a-TMetatron.txt                                           L5-S11-TMetatron  Metatron
+L5-S11a-TQ_A.txt                                                L5-S11-TQA  Q&A
+L5-S12a-TFull.txt                                               L5-S12  Two New Strands of DNA
+L5-S12a-TConversationJimRoxane.txt                              L5-S12-TConversationJimRoxane  Conversation Jim Roxane
+L5-S12a-TMetatron.txt                                           L5-S12-TMetatron  Metatron
+L5-S13a-TFull.txt                                               L5-S13  Two-Way Communication Between Cells
+L5-S13a-TUriel.txt                                              L5-S13-TUriel  Uriel
+L5-S14a-TFull.txt                                               L5-S14  Opening the Third Layer of the Light Body
+L5-S14a-TUriel.txt                                              L5-S14-TUriel  Uriel
+L5-S15a-TFull.txt                                               L5-S15  Fourth Strand of DNA
+L5-S15a-TUriel.txt                                              L5-S15-TUriel  Uriel
+L5-S16a-TFull.txt                                               L5-S16  Eighth Chakra and Christed Mind Looping
+L5-S16a-TUriel.txt                                              L5-S16-TUriel  Uriel
+L5-S17a-TFull.txt                                               L5-S17  Fourth Layer, Self Love
+L5-S17a-TMetatron.txt                                           L5-S17-TMetatron  Metatron
+L5-S18a-TFull.txt                                               L5-S18  Align Layers of the Light Body
+L5-S18a-TQ_A.txt                                                L5-S18-TQA  Q&A
+L5-S18a-TRaphael.txt                                            L5-S18-TRaphael  Raphael
+L5-S19a-TFull.txt                                               L5-S19  Fourth Eye, Fifth Strand
+L5-S19a-TRaphael.txt                                            L5-S19-TRaphael  Raphael
+L5-S20a-TFull.txt                                               L5-S20  Fourth Layer Completion
+L5-S20a-TRaphael.txt                                            L5-S20-TRaphael  Raphael
+L5-S21a-TFull.txt                                               L5-S21  Release Disappointment
+L5-S21a-TQ_A.txt                                                L5-S21-TQA  Q&A
+L5-S22a-TFull.txt                                               L5-S22  Intention in Etheric Then Physical Thymus
+L5-S22a-TUriel.txt                                              L5-S22-TUriel  Uriel
+L5-S23a-TFull.txt                                               L5-S23  More with Etheric and Physical Thymus
+L5-S23a-TMichael.txt                                            L5-S23-TMichael  Michael
+L5-S24a-TFull.txt                                               L5-S24  Bridge the Eighth, Ninth, and Tenth Chakras
+L5-S24a-TMetatron.txt                                           L5-S24-TMetatron  Metatron
+L5-S24a-TQ_A.txt                                                L5-S24-TQA  Q&A
+L5-S25a-TArchangels.txt                                         L5-S25-TArchangels  Archangels
+L5-S25a-TConversationJimRoxane.txt                              L5-S25-TConversationJimRoxane  Conversation Jim Roxane
+L5-S25a-TQ_A.txt                                                L5-S25-TQA  Q&A
+L5-S26a-TFull.txt                                               L5-S26  Embrace Your Will and Power
+L5-S26a-TElMorya.txt                                            L5-S26-TElMorya  El Morya
+L5-S27a-TFull.txt                                               L5-S27  The Holy Spirit Tetrahedron
+L5-S27a-TMotherMary.txt                                         L5-S27-TMotherMary  Mother Mary
+L5-S28a-TFull.txt                                               L5-S28  Remove Separation, Powerlessness, Victim
+L5-S28a-TConversationJimRoxane.txt                              L5-S28-TConversationJimRoxane  Conversation Jim Roxane
+L5-S28a-TUriel.txt                                              L5-S28-TUriel  Uriel
+L5-S29a-TFull.txt                                               L5-S29  Collective Nature of You
+L5-S29a-TMetatron.txt                                           L5-S29-TMetatron  Metatron
+L5-S30a-TFull.txt                                               L5-S30  Arc of the Covenant, Sixth Layer
+L5-S30a-TMetatron1.txt                                          L5-S30-TMetatron1  Metatron 1
+L5-S30a-TMetatron2.txt                                          L5-S30-TMetatron2  Metatron 2
+L5-S31a-TFull.txt                                               L5-S31  Spiritual Autonomic System
+L5-S32a-TFull.txt                                               L5-S32  Ze and Zeon Particles
+L5-S32a-TMetatron.txt                                           L5-S32-TMetatron  Metatron
+L5-S33a-TConversationJimRoxane.txt                              L5-S33-TConversationJimRoxane  Conversation Jim Roxane
+L5-S33a-TQ_A.txt                                                L5-S33-TQA  Q&A
+L5-S34a-TFull.txt                                               L5-S34  Merge Soul, Oversoul, Christed Oversoul, Soul-Spirit
+L5-S34a-TConversationJimRoxane.txt                              L5-S34-TConversationJimRoxane  Conversation Jim Roxane
+L5-S34a-TMetatron1.txt                                          L5-S34-TMetatron1  Metatron 1
+L5-S34a-TMetatron2.txt                                          L5-S34-TMetatron2  Metatron 2
+L5-S35a-TFull.txt                                               L5-S35  Dismantle Lower Level of Mental/Emotional Body
+L5-S35a-TClipsfromaphonecallJim.txt                             L5-S35-TClipsfromaphonecallJim  Clipsfromaphonecall Jim
+L5-S35a-TMetatron.txt                                           L5-S35-TMetatron  Metatron
+L5-S36a-TFull.txt                                               L5-S36  Merge the Oversoul into Your Body
+L5-S36a-TUriel.txt                                              L5-S36-TUriel  Uriel
+L5-S37a-TFull.txt                                               L5-S37  Anchor and Stabilize What We Have Done
+L5-S37a-TMetatron.txt                                           L5-S37-TMetatron  Metatron
+L5-S38a-TFull.txt                                               L5-S38  Table of Thanks and Receiving
+L5-S38a-TMetatron.txt                                           L5-S38-TMetatron  Metatron
+L5-S39a-TFull.txt                                               L5-S39  A Gathering of Masters
+L5-S39a-TConversationJimRoxane1.txt                             L5-S39-TConversationJimRoxane1  Conversation Jim Roxane 1
+L5-S39a-TConversationJimRoxane2.txt                             L5-S39-TConversationJimRoxane2  Conversation Jim Roxane 2
+L5-S39a-TMetatron.txt                                           L5-S39-TMetatron  Metatron
+L5-S40a-TFull.txt                                               L5-S40  Activation of Seventh Strand of DNA
+L5-S40a-TMetatron.txt                                           L5-S40-TMetatron  Metatron
+L5-S40a-TQ_A.txt                                                L5-S40-TQA  Q&A
+L5-S41a-TFull.txt                                               L5-S41  Next Activation of Seventh Layer
+L5-S41a-TMetatron.txt                                           L5-S41-TMetatron  Metatron
+L5-S41a-TQ_A.txt                                                L5-S41-TQA  Q&A
+L5-S42a-TFull.txt                                               L5-S42  Our Divine Unity of Spirit
+L5-S42a-TAllThatIs.txt                                          L5-S42-TAllThatIs  All That Is
+L5-S43a-TFull-V2.txt                                            L5-S43-TFullV2  Complete Class V2
+L5-S43a-TMetatron-V2.txt                                        L5-S43-TMetatronV2  Metatron V 2
+L5-S43a-TQ_A.txt                                                L5-S43-TQA  Q&A
+
+========================================================================
+ETPF  Enter the Present Future
+========================================================================
+ETPF-S1-Star Tetrahedron-Electric Blue.txt                      ETPF-S1-StarTetrahedronElectricBlue  Setting the Energy - Star Tetrahedron-Electric Blue
+ETPF-S2-A Blending.txt                                          ETPF-S2-ABlending  A Blending
+ETPF-S3-Arc of Covenant.txt                                     ETPF-S3-ArcofCovenant  Etheric Body and Arc of the Covenant
+ETPF-S3-Hello from Jim - Video.txt                              ETPF-S3-HellofromJimVideo  Hello from Jim - Video
+ETPF-S4-Creating the Platform of Love.txt                       ETPF-S4-CreatingthePlatformofLove  Creating the Platform of Love
+ETPF-S4-Level 5 QA 1.txt                                        ETPF-S4-Level5QA1  Level 5 Q&A 1
+ETPF-S4-Level 5 QA 2.txt                                        ETPF-S4-Level5QA2  Level 5 Q&A 2
+ETPF-S4-Level 5 QA 3.txt                                        ETPF-S4-Level5QA3  Level 5 Q&A 3
+ETPF-S5-Garden in the Sphere.txt                                ETPF-S5-GardenintheSphere  Garden in the Sphere
+ETPF-S5-Two Additional QA-Complete Day.txt                      ETPF-S5-TwoAdditionalQACompleteDay  Complete Day Call
+ETPF-S5-Two Additional QA-Complete Evening.txt                  ETPF-S5-TwoAdditionalQACompleteEvening  Complete Evening Call
+ETPF-S6-Anchoring Magenta.txt                                   ETPF-S6-AnchoringMagenta  Anchoring Magenta
+ETPF-S7-Death.txt                                               ETPF-S7-Death  Death
+ETPF-Suggested Classes-Arc of the Covenant Complete.txt         ETPF-SuggestedClasses-ArcoftheCovenantComplete  Arc of the Covenant
+ETPF-Suggested Classes-Metatron.txt                             ETPF-SuggestedClasses-Metatron  Metatron
+ETPF-Suggested Classes-Metatron Track 1.txt                     ETPF-SuggestedClasses-MetatronTrack1  Metatron Track 1
+ETPF-Suggested Classes-Metatron Track 2.txt                     ETPF-SuggestedClasses-MetatronTrack2  Metatron Track 2
+ETPF-Suggested Classes-Spiritual Autonomic System Complete.txt  ETPF-SuggestedClasses-SpiritualAutonomicSystemComplete  Spiritual Autonomic System
+ETPF-Suggested Classes-Ze and Ze-on Complete.txt                ETPF-SuggestedClasses-ZeandZeonComplete  Ze and Ze-on
+
+========================================================================
+CFWATI  Creating From Within All That Is
+========================================================================
+CFWATI-BONUS-Etheric Body Complete.txt                          CFWATI-BONUS-EthericBodyComplete  Experiencing the Etheric Body
+CFWATI-Listen Before-Boredom 2.txt                              CFWATI-ListenBefore-Boredom2  Boredom 2
+CFWATI-Listen Before-Boredom Into Creative Opportunity.txt      CFWATI-ListenBefore-BoredomIntoCreativeOpportunity  Boredom Into Creative Opportunity
+CFWATI-Listen Before-Boredom QA.txt                             CFWATI-ListenBefore-BoredomQA  Boredom Q&A Session
+CFWATI-Listen Before-Do You Use Cube to Create Lecture into Meitation.txt  CFWATI-ListenBefore-DoYouUseCubetoCreateLectureintoMeitation  Do you Use Cube to Create?
+CFWATI-Listen Before-Do You Use Cube to Create QA.txt           CFWATI-ListenBefore-DoYouUseCubetoCreateQA  Do You Use Cube to Create - Questions
+CFWATI-S1-Being Conscious in the Cell and Particle.txt          CFWATI-S1-BeingConsciousintheCellandParticle  Being Conscious in the Cell and Particle
+CFWATI-S2-Axiatonal Lines and Spin Points.txt                   CFWATI-S2-AxiatonalLinesandSpinPoints  Axiatonal Lines and Spin Points
+CFWATI-S2-Group Conversation 1.txt                              CFWATI-S2-GroupConversation1  Group Conversation 1
+CFWATI-S3-Elevate the Light of Source.txt                       CFWATI-S3-ElevatetheLightofSource  Elevate the Light of Source
+CFWATI-S4-Group Conversation 2.txt                              CFWATI-S4-GroupConversation2  Group Conversation 2
+CFWATI-S4-Jump Off the Cliff and FLY.txt                        CFWATI-S4-JumpOfftheCliffandFLY  Jump Off the Cliff and Fly!
+CFWATI-S5-Golden Nectar Complete.txt                            CFWATI-S5-GoldenNectarComplete  Golden Nectar Spinning Pineal
+CFWATI-S6-Quantum Field and the Ego Complete.txt                CFWATI-S6-QuantumFieldandtheEgoComplete  Quantum Field and the Ego
+CFWATI-S7-Color Codes and Merging with Oversoul.txt             CFWATI-S7-ColorCodesandMergingwithOversoul  Color Codes and Merging with Oversoul
+CFWATI-S7-Group Conversation 3.txt                              CFWATI-S7-GroupConversation3  Group Conversation 3
+CFWATI-S8-Doorway Where Magic Happens.txt                       CFWATI-S8-DoorwayWhereMagicHappens  Doorway Where Magic Happens
+CFWATI-S9-Fifth, Sixth, Seventh Dimensions.txt                  CFWATI-S9-FifthSixthSeventhDimensions  Fifth, Sixth and Seventh Dimensions
+CFWATI-S11-Bridging with Universal Mind.txt                     CFWATI-S11-BridgingwithUniversalMind  Bridging with Universal Mind
+CFWATI-S11-Conversation with El Morya PDF.txt                   CFWATI-S11-ConversationwithElMoryaPDF  Conversation with El Morya PDF
+CFWATI-S12-Doorway of Love and Will.txt                         CFWATI-S12-DoorwayofLoveandWill  Doorway of Love and Will
+CFWATI-S12-Group Conversation 4.txt                             CFWATI-S12-GroupConversation4  Group Conversation 4
+CFWATI-S13-Group Conversation 5.txt                             CFWATI-S13-GroupConversation5  Group Conversation 5
+CFWATI-S13-Permission.txt                                       CFWATI-S13-Permission  Permission
+CFWATI-S14-Shekhinah.txt                                        CFWATI-S14-Shekhinah  Shekhinah
+
+========================================================================
+LWTLB  Living Within The Light Body
+========================================================================
+LWTLB-Bonus Material-Experiencing the Etheric Body-Complete .txt  LWTLB-BonusMaterial-ExperiencingtheEthericBodyComplete  Experiencing the Etheric Body
+LWTLB-S1-Complete.txt                                           LWTLB-S1-Complete  Dying Without Losing the Body
+LWTLB-S2-Complete.txt                                           LWTLB-S2-Complete  Conscious Thinking
+LWTLB-S3-Complete.txt                                           LWTLB-S3-Complete  I Got a Lightbody - Now What?
+LWTLB-S4-Complete.txt                                           LWTLB-S4-Complete  Indigo Color Coding
+LWTLB-S5-Complete.txt                                           LWTLB-S5-Complete  Indigo and Magenta Color Codes
+LWTLB-S6-Complete.txt                                           LWTLB-S6-Complete  Upgrading the Geometric Fields
+LWTLB-S7-Complete.txt                                           LWTLB-S7-Complete  Utilizing the Rays in Expanded Ways
+LWTLB-S8-Complete.txt                                           LWTLB-S8-Complete  Questions and Answers
+LWTLB-S8-Supporting Material-Arc Complete.txt                   LWTLB-S8-SupportingMaterial-ArcComplete  Supporting Material - Arc of the Covenant
+LWTLB-S8-Supporting Material-Metatron Track 1.txt               LWTLB-S8-SupportingMaterial-MetatronTrack1  Supporting Material - Metatron Track 1
+LWTLB-S8-Supporting Material-Metatron Track 2.txt               LWTLB-S8-SupportingMaterial-MetatronTrack2  Supporting Material - Metatron Track 2
+LWTLB-S8-Supporting Material-Ze Complete.txt                    LWTLB-S8-SupportingMaterial-ZeComplete  Supporting Material - Ze
+LWTLB-S9-Complete.txt                                           LWTLB-S9-Complete  Thinking as the Soul
+LWTLB-S10-Complete.txt                                          LWTLB-S10-Complete  New Magnetics and Merging the Eighth Chakra
+LWTLB-S11-Complete.txt                                          LWTLB-S11-Complete  Drawing the Non-physical into the Physical
+LWTLB-S12-Complete.txt                                          LWTLB-S12-Complete  Questions and Answers
+LWTLB-S13-Complete.txt                                          LWTLB-S13-Complete  Engaging your Soul Extensions
+LWTLB-S13-Instructional Conversation with the We.txt            LWTLB-S13-InstructionalConversationwiththeWe  Instructional Conversation with the We
+LWTLB-S14-Complete.txt                                          LWTLB-S14-Complete  Clearing the Veils to the Causal Body
+LWTLB-S15-Complete.txt                                          LWTLB-S15-Complete  Creating the New Human
+(no ingested file)                                              LWTLB-S15-QA1  Q&A Call 1
+(no ingested file)                                              LWTLB-S15-QA2  Q&A Call 2
+LWTLB-S16-Complete.txt                                          LWTLB-S16-Complete  Experiencing Joy from within the Causal Body
+LWTLB-S17-Complete.txt                                          LWTLB-S17-Complete  Elevating the Christ within you
+LWTLB-S17-More of the Etheric Body.txt                          LWTLB-S17-MoreoftheEthericBody  More of the Etheric Body
+LWTLB-Setting the Foundation-Application of the Green Color Code Complete.txt  LWTLB-SettingtheFoundation-ApplicationoftheGreenColorCodeComplete  Application of the Green Color Code
+LWTLB-Setting the Foundation-Message from Jim.txt               LWTLB-SettingtheFoundation-MessagefromJim  Message from Jim
+LWTLB-Setting the Foundation-The Power of the Feminine Attention Point Within You Complete.txt  LWTLB-SettingtheFoundation-ThePoweroftheFeminineAttentionPointWithinYouComplete  The Power of the Feminine Attention Point Within You
+LWTLB-S15- QA 1.txt                                             LWTLB-S15-TQA1
+LWTLB-S15- QA 2.txt                                             LWTLB-S15-TQA2
+
+========================================================================
+R3  Reset 3
+========================================================================
+R3-S1-Love in the StarTetrahedron.txt                           R3-S1-LoveintheStarTetrahedron  Love in the StarTetrahedron
+R3-S2-Call with Level 5.txt                                     R3-S2-CallwithLevel5  Call with Level 5
+R3-S2-Structuring the Octave.txt                                R3-S2-StructuringtheOctave  Structuring the Octave
+R3-S3-Extra Call.txt                                            R3-S3-ExtraCall  Extra Call
+R3-S3-Outside of Time.txt                                       R3-S3-OutsideofTime  Outside of Time
+R3-S4-Merging Your Neurology.txt                                R3-S4-MergingYourNeurology  Merging Your Neurology
+R3-S5-Commanding Presence.txt                                   R3-S5-CommandingPresence  Commanding Presence
+R3-S6-Leveraging the Sleep Space.txt                            R3-S6-LeveragingtheSleepSpace  Leveraging the Sleep Space
+R3-S7-Dissolving Darkness.txt                                   R3-S7-DissolvingDarkness  Dissolving Darkness
+R3-S7-More About the Octave Complete.txt                        R3-S7-MoreAbouttheOctaveComplete  More About the Octave Complete
+R3-S8-Special Webinar Lecture to Meditation.txt                 R3-S8-SpecialWebinarLecturetoMeditation  Special Webinar Lecture to Meditation
+R3-S8-Special Webinar Meditation.txt                            R3-S8-SpecialWebinarMeditation  Special Webinar Meditation
+R3-S8-Special Webinar QA 1.txt                                  R3-S8-SpecialWebinarQA1  Special Webinar QA 1
+R3-S8-Special Webinar QA 2.txt                                  R3-S8-SpecialWebinarQA2  Special Webinar QA 2
+R3-S8-Take Two Steps Back.txt                                   R3-S8-TakeTwoStepsBack  Take Two Steps Back
+R3-S9-Living at Home.txt                                        R3-S9-LivingatHome  Living at Home
+R3-S10-The Beginning.txt                                        R3-S10-TheBeginning  The Beginning
+
+========================================================================
+R2  Reset 2
+========================================================================
+R2-S1-Imagination.txt                                           R2-S1-Imagination  Imagination
+R2-S1-Jim and Roxane Conversation.txt                           R2-S1-JimandRoxaneConversation  Jim and Roxane Conversation
+R2-S2-Conscious Creation in 4-5D.txt                            R2-S2-ConsciousCreationin45D  Conscious Creation in 4-5D
+R2-S2-Jim and Roxane Conversation.txt                           R2-S2-JimandRoxaneConversation  Jim and Roxane Conversation
+R2-S3-Group Conversation 1.txt                                  R2-S3-GroupConversation1  Group Conversation 1
+R2-S3-Merging with the Higher Self.txt                          R2-S3-MergingwiththeHigherSelf  Merging with the Higher Self
+R2-S3-Present-Quiet-Aware Lecture.txt                           R2-S3-PresentQuietAwareLecture  Present-Quiet-Aware Lecture
+R2-S3-Present-Quiet-Aware Meditation.txt                        R2-S3-PresentQuietAwareMeditation  Present-Quiet-Aware Meditation
+R2-S3-Roxane and Jim Conversation.txt                           R2-S3-RoxaneandJimConversation  Roxane and Jim Conversation
+R2-S4-Archangels Michael and Uriel.txt                          R2-S4-ArchangelsMichaelandUriel  Archangels Michael and Uriel
+R2-S4-Group Conversation 2.txt                                  R2-S4-GroupConversation2  Group Conversation 2
+R2-S4-Roxane and Jim Conversation.txt                           R2-S4-RoxaneandJimConversation  Roxane and Jim Conversation
+R2-S5-A Room in the Sixth Dimension.txt                         R2-S5-ARoomintheSixthDimension  A Room in the Sixth Dimension
+R2-S5-Group Conversation 3.txt                                  R2-S5-GroupConversation3  Group Conversation 3
+R2-S6-Extra call - Hello and QA.txt                             R2-S6-ExtracallHelloandQA  Extra call - Hello and QA
+R2-S6-Extra call - Lecture 1.txt                                R2-S6-ExtracallLecture1  Extra call - Lecture 1
+R2-S6-Extra call - Lecture 2.txt                                R2-S6-ExtracallLecture2  Extra call - Lecture 2
+R2-S6-Extra call - Meditation 1.txt                             R2-S6-ExtracallMeditation1  Extra call - Meditation 1
+R2-S6-Extra call - Meditation 2.txt                             R2-S6-ExtracallMeditation2  Extra call - Meditation 2
+R2-S6-Simultaneous Time Choices.txt                             R2-S6-SimultaneousTimeChoices  Simultaneous Time Choices
+R2-S7-Downloading Source Code.txt                               R2-S7-DownloadingSourceCode  Downloading Source Code
+R2-S8-Elevating the Chakras.txt                                 R2-S8-ElevatingtheChakras  Elevating the Chakras
+R2-S8-Group Conversation 4.txt                                  R2-S8-GroupConversation4  Group Conversation 4
+R2-S9-The Other Side of the Line.txt                            R2-S9-TheOtherSideoftheLine  The Other Side of the Line
+R2-S10-Call with Level 5.txt                                    R2-S10-CallwithLevel5  Call with Level 5
+R2-S10-Imagination and the Sixth Dimension.txt                  R2-S10-ImaginationandtheSixthDimension  Imagination and the Sixth Dimension
+(no ingested file)                                              R2-S10-QA1  QA 1
+(no ingested file)                                              R2-S10-QA2  QA 2
+R2-Special-Track 1 - Lecture to Meditation.txt                  R2-Special-Track1LecturetoMeditation  Special Reset Webinar
+R2-Special-Track 2 - QA 1.txt                                   R2-Special-Track2QA1  Special Reset Webinar
+R2-Special-Track 3 - Meditation.txt                             R2-Special-Track3Meditation  Special Reset Webinar
+R2-Special-Track 4- QA 2.txt                                    R2-Special-Track4QA2  Special Reset Webinar
+R2-S10-QA 1.txt                                                 R2-S10-TQA1
+R2-S10-QA 2.txt                                                 R2-S10-TQA2
+
+========================================================================
+R1  Reset 1
+========================================================================
+R1-Additional Material-Lecture to Meditation.txt                R1-AdditionalMaterial-LecturetoMeditation  Special Reset Webinar
+R1-Additional Material-Meditation.txt                           R1-AdditionalMaterial-Meditation  Special Reset Webinar
+R1-Additional Material-Questions and Answers 1.txt              R1-AdditionalMaterial-QuestionsandAnswers1  Special Reset Webinar
+R1-Additional Material-Questions and Answers 2.txt              R1-AdditionalMaterial-QuestionsandAnswers2  Special Reset Webinar
+R1-Bonus Material-Experiencing the Etheric Body.txt             R1-BonusMaterial-ExperiencingtheEthericBody  Experiencing the Etheric Body
+R1-S1-First Two God Particles.txt                               R1-S1-FirstTwoGodParticles  First Two God Particles
+R1-S1-Merging Layers of Consciousness.txt                       R1-S1-MergingLayersofConsciousness  Merging Layers of Consciousness
+R1-S1-Practice with Axiatonal Lines.txt                         R1-S1-PracticewithAxiatonalLines  Practice with Axiatonal Lines
+R1-S2-Can You Accept You.txt                                    R1-S2-CanYouAcceptYou  Can You Accept You?
+R1-S2-Complete Arc of Covenant.txt                              R1-S2-CompleteArcofCovenant  Supporting Material for S2 - Complete Arc of Covenant
+R1-S2-Complete Ze Ze-on.txt                                     R1-S2-CompleteZeZeon  Supporting Material for S2 - Complete Ze Ze-on
+R1-S2-Listen First - Metatron.txt                               R1-S2-ListenFirstMetatron  Supporting Material for S2 - Listen First - Metatron
+R1-S2-Metatron Track 1.txt                                      R1-S2-MetatronTrack1  Supporting Material for S2 - Metatron Track 1
+R1-S2-Metatron Track 2.txt                                      R1-S2-MetatronTrack2  Supporting Material for S2 - Metatron Track 2
+R1-S3-Allow It to Come to You.txt                               R1-S3-AllowIttoCometoYou  Allow It to Come to You
+R1-S3-Jim and Roxane Conversation.txt                           R1-S3-JimandRoxaneConversation  Jim and Roxane Conversation
+R1-S3-Supporting Material Complete Class.txt                    R1-S3-SupportingMaterialCompleteClass  Supporting Material for Session 3
+R1-S3-Supporting Material Jim and Roxane Conversation.txt       R1-S3-SupportingMaterialJimandRoxaneConversation  Supporting Material for S3 - Conversation between Jim and Roxane
+R1-S3-Supporting Material QA with Previous L5 Class.txt         R1-S3-SupportingMaterialQAwithPreviousL5Class  Supporting Material for S3 - QA with Previous L5 Class
+R1-S4-Crystalizing Love.txt                                     R1-S4-CrystalizingLove  Crystalizing Love
+R1-S5-Be the Molecule.txt                                       R1-S5-BetheMolecule  Be the Molecule
+R1-S5-Level 5 QA.txt                                            R1-S5-Level5QA  Level 5 QA
+R1-S6-Group Conversation 1.txt                                  R1-S6-GroupConversation1  Group Conversation 1
+R1-S6-Group Conversation 2.txt                                  R1-S6-GroupConversation2  Group Conversation 2
+R1-S6-Taste of a Strawberry.txt                                 R1-S6-TasteofaStrawberry  Taste of a Strawberry
+R1-S7-Changing Your Default Patterns.txt                        R1-S7-ChangingYourDefaultPatterns  Changing Your Default Patterns
+R1-S7-Group Conversation 3.txt                                  R1-S7-GroupConversation3  Group Conversation 3
+R1-S8-Group Conversation 4.txt                                  R1-S8-GroupConversation4  Group Conversation 4
+R1-S8-Increments of Awareness.txt                               R1-S8-IncrementsofAwareness  Increments of Awareness
+R1-S9-You and Simultaneous Time.txt                             R1-S9-YouandSimultaneousTime  You and Simultaneous Time
+R1-S10-Call with Level 5.txt                                    R1-S10-CallwithLevel5  Call with Level 5
+R1-S10-Finding Your Way Home.txt                                R1-S10-FindingYourWayHome  Finding Your Way Home
+R1-S10-Group Conversation 5.txt                                 R1-S10-GroupConversation5  Group Conversation 5
+R1-S10-QA with a Previous Group.txt                             R1-S10-QAwithaPreviousGroup  QA with a Previous Group
+R1-S10-Saturday - Hello and QA.txt                              R1-S10-SaturdayHelloandQA  Saturday - Hello and QA
+R1-S10-Saturday - Lecture 1.txt                                 R1-S10-SaturdayLecture1  Saturday - Lecture 1
+R1-S10-Saturday - Lecture 2.txt                                 R1-S10-SaturdayLecture2  Saturday - Lecture 2
+R1-S10-Saturday - Meditation 1.txt                              R1-S10-SaturdayMeditation1  Saturday - Meditation 1
+R1-S10-Saturday - Meditation 2.txt                              R1-S10-SaturdayMeditation2  Saturday - Meditation 2
+R1-S10-Sunday Afternoon QA.txt                                  R1-S10-SundayAfternoonQA  Sunday Afternoon QA
+R1-S10-Sunday Morning QA.txt                                    R1-S10-SundayMorningQA  Sunday Morning QA
+R1-Welcome-Special Winter Solstice.txt                          R1-Welcome-SpecialWinterSolstice  Welcome
+R1-Welcome-What Is This New Crystallized Pink Light of Love.txt  R1-Welcome-WhatIsThisNewCrystallizedPinkLightofLove  Welcome
+
+========================================================================
+ML1  Mastery Live 1
+========================================================================
+ML1-C1-S1.txt                                                   ML1-C1-S1  Stepping Beyond 3D
+ML1-C1-S2.txt                                                   ML1-C1-S2  Creating Your 5D Default
+ML1-C2-S1.txt                                                   ML1-C2-S1  Changing the Game Board
+ML1-C2-S2.txt                                                   ML1-C2-S2  Thought Into Form
+ML1-C3-S1.txt                                                   ML1-C3-S1  Living Beyond the Physical
+ML1-C3-S2.txt                                                   ML1-C3-S2  The Artist and the Experience
+ML1-C4-S1.txt                                                   ML1-C4-S1  Returning Home
+ML1-C5-S1.txt                                                   ML1-C5-S1  Stability in the Shift
+ML1-C5-S2.txt                                                   ML1-C5-S2  Give to Yourself
+
+========================================================================
+ML2  Mastery Live 2
+========================================================================
+ML2-C1-S1.txt                                                   ML2-C1-S1  Stepping Into the Cloud: The Park Bench as Your Anchor
+ML2-C1-S2.txt                                                   ML2-C1-S2  Entering the New Realm of Consciousness
+ML2-C2-S1.txt                                                   ML2-C2-S1  Becoming Conscious in Simultaneous Time
+ML2-C2-S2.txt                                                   ML2-C2-S2  Magnetics, Geometry, and the New Human Alignment
+ML2-C3-S1.txt                                                   ML2-C3-S1  From Thinking to Experiencing
+ML2-C3-S2.txt                                                   ML2-C3-S2  Streaming Intelligence & the State of Comfortable Being
+ML2-C4-S1.txt                                                   ML2-C4-S1  Consciousness As Intelligence
+ML2-C4-S2.txt                                                   ML2-C4-S2  Living Light Intelligence: Knowledge, Time, and New Awareness
+ML2-C5-S1.txt                                                   ML2-C5-S1  Expanding into Multidimensional Consciousness
+ML2-C5-S2.txt                                                   ML2-C5-S2  The Slower You Go...
+
+========================================================================
+ML3  Mastery Live 3
+========================================================================
+ML3-C1-S1.txt                                                   ML3-C1-S1  Entering the Octave: Releasing Old Patterns
+ML3-C1-S2.txt                                                   ML3-C1-S2  Finding Stability in Change 
+ML3-C2-S1.txt                                                   ML3-C2-S1  The Power of Smoothness
+ML3-C2-S2.txt                                                   ML3-C2-S2  The 90-Degree Shift
+ML3-C3-S1.txt                                                   ML3-C3-S1  Creating Through Light
+ML3-C3-S2.txt                                                   ML3-C3-S2  Attention Shapes Reality
+ML3-C4-S1.txt                                                   ML3-C4-S1  Holding the Door
+ML3-C4-S2.txt                                                   ML3-C4-S2  Confusion to Creation
+ML3-C5-S1.txt                                                   ML3-C5-S1  From Imagination to Reality
+ML3-C5-S2.txt                                                   ML3-C5-S2  Oneness with Source: The Creator Within
+
+========================================================================
+ML4  Mastery Live 4
+========================================================================
+ML4-C1-S1.txt                                                   ML4-C1-S1  Awakening the Living Light Within
+ML4-C1-S2.txt                                                   ML4-C1-S2  Stability in a Changing Energy Field
+ML4-C2-S1.txt                                                   ML4-C2-S1  Stepping Into a New Reality
+ML4-C2-S2.txt                                                   ML4-C2-S2  Choosing Your Path of Creation
+ML4-C3-S1.txt                                                   ML4-C3-S1  The Shift Into Higher Intelligence
+ML4-C3-S2.txt                                                   ML4-C3-S2  Entering the Field of Illumination
+ML4-C4-S1.txt                                                   ML4-C4-S1  Owning Your Presence in a New Landscape
+ML4-C4-S2.txt                                                   ML4-C4-S2  Living in the Space of Creation
+ML4-C5-S1.txt                                                   ML4-C5-S1  I Am the Creator
+ML4-C5-S2.txt                                                   ML4-C5-S2  Building a New Reality Together
+
+========================================================================
+ML5  Mastery Live 5
+========================================================================
+ML5-C1-S1.txt                                                   ML5-C1-S1  Creating from Clarity
+ML5-C1-S2.txt                                                   ML5-C1-S2  The Power of Observation
+ML5-C2-S1.txt                                                   ML5-C2-S1  Creating Your Atmosphere
+ML5-C2-S2.txt                                                   ML5-C2-S2  Midwives of the New Realm
+ML5-C3-S1.txt                                                   ML5-C3-S1  The Sacred Heart Awakens
+ML5-C3-S2.txt                                                   ML5-C3-S2  Beyond the Edge
+ML5-C4-S1.txt                                                   ML5-C4-S1  Stabilizing the New You
+ML5-C4-S2.txt                                                   ML5-C4-S2  Remembering Who You Are
+ML5-C4-S3.txt                                                   ML5-C4-S3  How Are You Dressed?
+ML5-C5-S1.txt                                                   ML5-C5-S1  Creating from the Heart
+
+========================================================================
+ML6  Mastery Live 6
+========================================================================
+ML6-C1-S1.txt                                                   ML6-C1-S1  Entering the Field of Creation
+ML6-C1-S2.txt                                                   ML6-C1-S2  The Mechanics of Instant Creation
+ML6-C2-S1.txt                                                   ML6-C2-S1  Stabilizing Awareness in a Shifting Reality
+ML6-C2-S2.txt                                                   ML6-C2-S2  From Confusion to Mastery
+ML6-C3-S1.txt                                                   ML6-C3-S1  Choosing Reality Through Frequency
+ML6-C3-S2.txt                                                   ML6-C3-S2  The Architecture of Experience
+ML6-C4-S1.txt                                                   ML6-C4-S1  The Power of Intentional Attention
+ML6-C4-S2.txt                                                   ML6-C4-S2  Embodying the Creator State
+ML6-C5-S1.txt                                                   ML6-C5-S1  Integration and Effortless Flow
+ML6-C5-S2.txt                                                   ML6-C5-S2  Living in the Created Reality
+
+========================================================================
+ML7  Mastery Live 7
+========================================================================
+ML7-C1-S1.txt                                                   ML7-C1-S1  From Wanting to Having: Becoming the Creator
+ML7-C1-S2.txt                                                   ML7-C1-S2  Being Seen and Creating Effortlessly
+ML7-C2-S1.txt                                                   ML7-C2-S1  Stability in the Mush: Holding Your Point of Reference
+ML7-C3-S2.txt                                                   ML7-C3-S2  Alignment, Color, and Living Creation
+ML7-C4-S2.txt                                                   ML7-C4-S2  The Power of Yes
+ML7-C5-S1.txt                                                   ML7-C5-S1  Living in the 0.01 Field
+ML7-C5-S2.txt                                                   ML7-C5-S2  Rewriting Reality Through Awareness
+
+========================================================================
+ML8  Mastery Live 8
+========================================================================
+ML8-C1-S1.txt                                                   ML8-C1-S1  Entering Point 0.01
+ML8-C1-S2.txt                                                   ML8-C1-S2  Commanding Presence
+ML8-C2-S1.txt                                                   ML8-C2-S1  The Golden Thread of Creation
+ML8-C2-S2.txt                                                   ML8-C2-S2  Weaving Love and Intelligence: Stepping Beyond 3D Awareness
+ML8-C3-S1.txt                                                   ML8-C3-S1  Choice Point: Entering Coherent Awareness
+ML8-C3-S2.txt                                                   ML8-C3-S2  Embodying the New Human
+
+========================================================================
+Conf2011  Conference 2011 - The Christ Consciousness Returns
+========================================================================
+2011-Conf-D1-AM.txt                                             Conf2011-D1AM  Day 1 AM
+2011-Conf-D1-PM.txt                                             Conf2011-D1PM  Day 1 PM
+2011-Conf-D1-QA.txt                                             Conf2011-D1QA  Day 1 QA
+2011-Conf-D2-AM.txt                                             Conf2011-D2AM  Day 2 AM
+2011-Conf-D2-PM.txt                                             Conf2011-D2PM  Day 2 PM
+2011-Conf-D3-Full.txt                                           Conf2011-D3Full  Day 3 Full
+
+========================================================================
+Conf2012  Conference 2012 - The End of Separation
+========================================================================
+2012-Conf-D1-AM.txt                                             Conf2012-D1AM  Day 1 AM
+2012-Conf-D1-PM.txt                                             Conf2012-D1PM  Day 1 PM
+2012-Conf-D2-AM.txt                                             Conf2012-D2AM  Day 2 AM
+2012-Conf-D2-PM.txt                                             Conf2012-D2PM  Day 2 PM
+2012-Conf-D2-QA.txt                                             Conf2012-D2QA  Day 2 QA
+2012-Conf-D3-AM.txt                                             Conf2012-D3AM  Day 3 AM
+2012-Conf-D3-PM.txt                                             Conf2012-D3PM  Day 3 PM
+
+========================================================================
+Conf2023  Conference 2023 - Step into the Octave
+========================================================================
+2023-Conf-D1-AM.txt                                             Conf2023-D1AM  Day 1 AM
+2023-Conf-D1-PM.txt                                             Conf2023-D1PM  Day 1 PM
+2023-Conf-D2-AM.txt                                             Conf2023-D2AM  Day 2 AM
+2023-Conf-D2-PM.txt                                             Conf2023-D2PM  Day 2 PM
+2023-Conf-D2-PM-QA.txt                                          Conf2023-D2PMQA  Day 2 PM QA
+2023-Conf-D3-AM.txt                                             Conf2023-D3AM  Day 3 AM
+2023-Conf-D3-PM.txt                                             Conf2023-D3PM  Day 3 PM
+2023-Conf-FollowUp-Full.txt                                     Conf2023-FollowUpFull  Follow-Up Full
+
+========================================================================
+Conf2024A  Conference 2024 Phoenix Arizona
+========================================================================
+2024-ConfA-D1-AM1.txt                                           Conf2024A-D1AM1  Day 1 AM1
+2024-ConfA-D1-AM2.txt                                           Conf2024A-D1AM2  Day 1 AM2
+2024-ConfA-D1-PM1.txt                                           Conf2024A-D1PM1  Day 1 PM1
+2024-ConfA-D1-PM2.txt                                           Conf2024A-D1PM2  Day 1 PM2
+2024-ConfA-D2-AM1.txt                                           Conf2024A-D2AM1  Day 2 AM1
+2024-ConfA-D2-AM2.txt                                           Conf2024A-D2AM2  Day 2 AM2
+2024-ConfA-D2-PM1.txt                                           Conf2024A-D2PM1  Day 2 PM1
+2024-ConfA-D2-PM2.txt                                           Conf2024A-D2PM2  Day 2 PM2
+2024-ConfA-D3-AM1.txt                                           Conf2024A-D3AM1  Day 3 AM1
+2024-ConfA-D3-AM2.txt                                           Conf2024A-D3AM2  Day 3 AM2
+2024-ConfA-D3-PM-QA.txt                                         Conf2024A-D3PMQA  Day 3 PM QA
+
+========================================================================
+Conf2024B  Conference 2024 Bristol England
+========================================================================
+2024-ConfB-D1-AM1.txt                                           Conf2024B-D1AM1  Day 1 AM1
+2024-ConfB-D1-AM2.txt                                           Conf2024B-D1AM2  Day 1 AM2
+2024-ConfB-D1-PM1.txt                                           Conf2024B-D1PM1  Day 1 PM1
+2024-ConfB-D1-PM2.txt                                           Conf2024B-D1PM2  Day 1 PM2
+2024-ConfB-D2-AM1.txt                                           Conf2024B-D2AM1  Day 2 AM1
+2024-ConfB-D2-AM2.txt                                           Conf2024B-D2AM2  Day 2 AM2
+2024-ConfB-D2-AM3.txt                                           Conf2024B-D2AM3  Day 2 AM3
+2024-ConfB-D2-PM1.txt                                           Conf2024B-D2PM1  Day 2 PM1
+2024-ConfB-D2-PM2.txt                                           Conf2024B-D2PM2  Day 2 PM2
+2024-ConfB-D3-AM1.txt                                           Conf2024B-D3AM1  Day 3 AM1
+2024-ConfB-D3-AM2.txt                                           Conf2024B-D3AM2  Day 3 AM2
+2024-ConfB-D3-AM3.txt                                           Conf2024B-D3AM3  Day 3 AM3
+2024-ConfB-D3-PM1.txt                                           Conf2024B-D3PM1  Day 3 PM1
+2024-ConfB-D3-PM2.txt                                           Conf2024B-D3PM2  Day 3 PM2
+
+========================================================================
+Conf2025  Conference 2025 San Diego
+========================================================================
+2025-Conf-D1-AM1.txt                                            Conf2025-D1AM1  Day 1 AM1
+2025-Conf-D1-AM2.txt                                            Conf2025-D1AM2  Day 1 AM2
+2025-Conf-D1-PM1.txt                                            Conf2025-D1PM1  Day 1 PM1
+2025-Conf-D1 -PM2.txt                                           Conf2025-D1PM2  Day 1 PM2
+2025-Conf-D2-AM1.txt                                            Conf2025-D2AM1  Day 2 AM1
+2025-Conf-D2-AM2.txt                                            Conf2025-D2AM2  Day 2 AM2
+2025-Conf-D2-PM1.txt                                            Conf2025-D2PM1  Day 2 PM1
+2025-Conf-D2-QA.txt                                             Conf2025-D2QA  Day 2 QA
+2025-Conf-D3-AM1.txt                                            Conf2025-D3AM1  Day 3 AM1
+2025-Conf-D3-AM2.txt                                            Conf2025-D3AM2  Day 3 AM2
+2025-Conf-D3-PM.txt                                             Conf2025-D3PM  Day 3 PM
+2025-Conf-PreConf-1.txt                                         Conf2025-PreConf1  Pre-Conference 1
+2025-Conf-PreConf-2.txt                                         Conf2025-PreConf2  Pre-Conference 2
+
+========================================================================
+Other  Other
+========================================================================
+ACIMA-final.pdf                                                 book:ACIMA-final  A Course in Mastering Alchemy Book
+S13 cfwati_Convo5-220921-153624.txt                             (unparsed)
