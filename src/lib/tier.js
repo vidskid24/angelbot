@@ -116,7 +116,8 @@ export async function resolveUserTier(userId, email) {
   if (envOverride) return envOverride;
 
   const { hasActivePaidEnrollment } = await import('./thinkific-enrollment.js');
-  if (await hasActivePaidEnrollment(userId, email)) return 'paid';
+  // strict: a Thinkific 429/5xx throws instead of being read as "no paid enrollment".
+  if (await hasActivePaidEnrollment(userId, email, { strict: true })) return 'paid';
 
   return 'free';
 }
@@ -132,7 +133,13 @@ export async function ensureUserTier(userId, email, options = {}) {
   const force = options.force === true;
 
   if (!isDbEnabled()) {
-    return resolveUserTier(userId, email);
+    try {
+      return await resolveUserTier(userId, email);
+    } catch (err) {
+      if (err?.code !== 'THINKIFIC_UPSTREAM') throw err;
+      console.warn(`[tier] Thinkific unavailable (${err.status}); defaulting to free for this request only.`);
+      return 'free';
+    }
   }
 
   const envOverride = getEnvTierOverride(userId, email);
@@ -151,7 +158,19 @@ export async function ensureUserTier(userId, email, options = {}) {
     }
   }
 
-  const tier = await resolveUserTier(userId, email);
+  let tier;
+  try {
+    tier = await resolveUserTier(userId, email);
+  } catch (err) {
+    if (err?.code !== 'THINKIFIC_UPSTREAM') throw err;
+    // Thinkific rate-limited or down: keep the last saved tier and do not save a guess.
+    // With no saved tier, answer free for this request only; the next request checks again.
+    const fallback = existing?.tier === 'paid' ? 'paid' : 'free';
+    console.warn(
+      `[tier] Thinkific unavailable (${err.status}); using ${existing?.tier ? 'saved' : 'default'} tier ${fallback} without saving.`
+    );
+    return fallback;
+  }
   await users.upsertUserProfile(userId, email, tier);
   return tier;
 }

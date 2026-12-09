@@ -165,9 +165,11 @@ export async function resolveProductIdsFromNames(names) {
  * @param {string} [email]
  * @returns {Promise<object[]>}
  */
-export async function fetchThinkificEnrollments(userId, email) {
+export async function fetchThinkificEnrollments(userId, email, options = {}) {
   const headers = thinkificHeaders();
   if (!headers) return [];
+  // strict: throw ThinkificUpstreamError on 429/5xx instead of returning a partial/empty list.
+  const strict = options.strict === true;
 
   const thinkificUserId = String(userId || '').trim();
   const queries = [];
@@ -203,6 +205,7 @@ export async function fetchThinkificEnrollments(userId, email) {
       }
       const res = await fetch(url.toString(), { headers });
       if (!res.ok) {
+        if (strict && isUpstreamFailure(res.status)) throw new ThinkificUpstreamError(res.status);
         console.warn('Thinkific enrollments API:', res.status, await res.text().catch(() => ''));
         break;
       }
@@ -222,6 +225,7 @@ export async function fetchThinkificEnrollments(userId, email) {
       url.searchParams.set('limit', '100');
       const res = await fetch(url.toString(), { headers });
       if (!res.ok) {
+        if (strict && isUpstreamFailure(res.status)) throw new ThinkificUpstreamError(res.status);
         if (page === 1) {
           const body = await res.text().catch(() => '');
           // 404 after an empty /enrollments list is common for free users with no courses.
@@ -247,6 +251,23 @@ export async function fetchThinkificEnrollments(userId, email) {
   }
 
   return merged;
+}
+
+/**
+ * Thinkific rate limit (429) or server error. The lookup failed, so the user's
+ * enrollments are unknown. Callers that decide tier must not treat this as "no enrollments".
+ */
+export class ThinkificUpstreamError extends Error {
+  constructor(status) {
+    super(`Thinkific API responded ${status}`);
+    this.name = 'ThinkificUpstreamError';
+    this.code = 'THINKIFIC_UPSTREAM';
+    this.status = status;
+  }
+}
+
+function isUpstreamFailure(status) {
+  return status === 429 || status >= 500;
 }
 
 function enrollmentMatchesPaidProduct(enrollment, matchers) {
@@ -300,7 +321,7 @@ async function buildEffectiveMatchers(userId, email) {
  * @param {string} [email]
  * @returns {Promise<boolean>}
  */
-export async function hasActivePaidEnrollment(userId, email) {
+export async function hasActivePaidEnrollment(userId, email, options = {}) {
   const base = parsePaidProductMatchers();
   if (!isThinkificConfigured() || (base.ids.size === 0 && base.names.size === 0)) return false;
 
@@ -312,9 +333,10 @@ export async function hasActivePaidEnrollment(userId, email) {
     const matchers = await buildEffectiveMatchers(userId, email);
     if (matchers.ids.size === 0 && matchers.names.size === 0) return false;
 
-    const items = await fetchThinkificEnrollments(userId, email);
+    const items = await fetchThinkificEnrollments(userId, email, { strict: options.strict === true });
     return items.some((enrollment) => isActiveEnrollment(enrollment, matchers));
   } catch (err) {
+    if (err?.code === 'THINKIFIC_UPSTREAM') throw err;
     console.warn('Thinkific enrollment check failed:', err?.message || err);
     return false;
   }
