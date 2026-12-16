@@ -13,6 +13,47 @@ import {
 
 /** @typedef {'owned' | 'membership'} CourseLinkVariant */
 
+/** Last successful enrollment list per user, used when Thinkific rate-limits a later lookup. */
+const lastEnrollmentsByUser = new Map();
+
+function enrollmentCacheKey(userId, email) {
+  return `${String(userId || '').trim()}|${String(email || '').trim().toLowerCase()}`;
+}
+
+/**
+ * Strict enrollment lookup. A 429/5xx is unknown, not an empty enrollment list.
+ * @param {string} userId
+ * @param {string} [email]
+ * @returns {Promise<{ items: object[] | null; unknown: boolean }>}
+ */
+async function loadEnrollmentsForAccess(userId, email) {
+  const key = enrollmentCacheKey(userId, email);
+  try {
+    const items = await fetchThinkificEnrollments(userId, email, { strict: true });
+    lastEnrollmentsByUser.set(key, items);
+    return { items, unknown: false };
+  } catch (err) {
+    if (err?.code !== 'THINKIFIC_UPSTREAM') throw err;
+    if (lastEnrollmentsByUser.has(key)) {
+      console.warn(
+        `[course-access] Thinkific unavailable (${err.status}); using last known enrollments.`
+      );
+      return { items: lastEnrollmentsByUser.get(key), unknown: false };
+    }
+    console.warn(`[course-access] Thinkific unavailable (${err.status}); enrollments unknown.`);
+    return { items: null, unknown: true };
+  }
+}
+
+function catalogLevelCodes(catalog) {
+  const levels = catalog?.levels && typeof catalog.levels === 'object' ? catalog.levels : {};
+  return Object.keys(levels).filter((code) => {
+    if (String(code).startsWith('book:')) return false;
+    const title = String(levels[code]?.title || '');
+    return !/\bbook\b/i.test(title);
+  });
+}
+
 /**
  * @param {string} envKey
  * @returns {{ ids: Set<number>; names: Set<string> }}
@@ -128,11 +169,13 @@ export async function resolveCourseLinkVariant(userId, email) {
   if (thinkificUserId.startsWith('email:') && !email) return null;
 
   try {
-    const [ownedMatchers, membershipMatchers, items] = await Promise.all([
+    const [ownedMatchers, membershipMatchers, enrollmentLoad] = await Promise.all([
       hasOwnedConfig ? buildEffectiveMatchers(ownedBase) : Promise.resolve(null),
       hasMembershipConfig ? buildEffectiveMatchers(membershipBase) : Promise.resolve(null),
-      fetchThinkificEnrollments(userId, email),
+      loadEnrollmentsForAccess(userId, email),
     ]);
+    if (enrollmentLoad.unknown) return null;
+    const items = enrollmentLoad.items || [];
 
     let hasOwned = false;
     let hasMembership = false;
@@ -228,13 +271,16 @@ export async function userHasAccessToCourseLevel(userId, email, levelCode, catal
     const hasMembershipConfig = membershipBase.ids.size > 0 || membershipBase.names.size > 0;
     const hasMembershipVariant = Boolean(levelEntry.variants?.membership);
 
-    const [items, courses, membershipMatchers] = await Promise.all([
-      fetchThinkificEnrollments(userId, email),
+    const [enrollmentLoad, courses, membershipMatchers] = await Promise.all([
+      loadEnrollmentsForAccess(userId, email),
       fetchThinkificCourses(),
       hasMembershipConfig && hasMembershipVariant
         ? buildEffectiveMatchers(membershipBase)
         : Promise.resolve(null),
     ]);
+    // Paid callers only reach this check. Unknown is not "not enrolled".
+    if (enrollmentLoad.unknown) return true;
+    const items = enrollmentLoad.items || [];
 
     /** @type {Map<number, { id: number; name: string; slug: string }>} */
     const courseById = new Map();
@@ -268,11 +314,7 @@ export async function userHasAccessToCourseLevel(userId, email, levelCode, catal
  */
 export async function listAccessibleLevelCodes(userId, email, catalog) {
   const levels = catalog?.levels && typeof catalog.levels === 'object' ? catalog.levels : {};
-  const codes = Object.keys(levels).filter((code) => {
-    if (String(code).startsWith('book:')) return false;
-    const title = String(levels[code]?.title || '');
-    return !/\bbook\b/i.test(title);
-  });
+  const codes = catalogLevelCodes(catalog);
   if (!codes.length) return new Set();
   if (!isThinkificConfigured()) return new Set(codes);
 
@@ -283,11 +325,14 @@ export async function listAccessibleLevelCodes(userId, email, catalog) {
   try {
     const membershipBase = parseProductMatchersFromEnv('THINKIFIC_MEMBERSHIP_PRODUCT_IDS');
     const hasMembershipConfig = membershipBase.ids.size > 0 || membershipBase.names.size > 0;
-    const [items, courses, membershipMatchers] = await Promise.all([
-      fetchThinkificEnrollments(userId, email),
+    const [enrollmentLoad, courses, membershipMatchers] = await Promise.all([
+      loadEnrollmentsForAccess(userId, email),
       fetchThinkificCourses(),
       hasMembershipConfig ? buildEffectiveMatchers(membershipBase) : Promise.resolve(null),
     ]);
+    // Do not show an empty course list just because Thinkific rate-limited the lookup.
+    if (enrollmentLoad.unknown) return new Set(codes);
+    const items = enrollmentLoad.items || [];
 
     /** @type {Map<number, { id: number; name: string; slug: string }>} */
     const courseById = new Map();
@@ -320,6 +365,6 @@ export async function listAccessibleLevelCodes(userId, email, catalog) {
     return allowed;
   } catch (err) {
     console.warn('Accessible course list failed:', err?.message || err);
-    return new Set();
+    return new Set(catalogLevelCodes(catalog));
   }
 }
